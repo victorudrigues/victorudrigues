@@ -33,8 +33,8 @@ I currently work on an **ETRM (Energy Trading and Risk Management)** platform fo
 ## GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=victorudrigues&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorudrigues&layout=compact&hide_border=true" alt="Top languages" />
 </p>
 
 #### Find me elsewhere
